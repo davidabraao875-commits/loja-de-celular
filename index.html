@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ponto do Celular</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Cell Variedades</h1>
+    <nav>
+      <a href="#android">Android</a>
+      <a href="#apple">Apple</a>
+      <a href="#cadastro">Cadastro e entrega</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="produtos">
+      <h2>Escolha seu próximo celular</h2>
+      <div class="filtros">
+        <label>Buscar <input type="search" id="busca" placeholder="Ex.: Galaxy"></label>
+        <label>Ordenar
+          <select id="ordem">
+            <option value="">Padrão</option>
+            <option value="menor">Menor preço</option>
+            <option value="maior">Maior preço</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="android">
+      <h2>Android</h2>
+      <div class="grade" id="lista-android"></div>
+    </section>
+
+    <section id="apple">
+      <h2>Apple</h2>
+      <div class="grade" id="lista-apple"></div>
+    </section>
+
+    <section id="cadastro">
+      <h2>Cadastro e entrega</h2>
+      <p id="escolhido">Nenhum celular escolhido ainda.</p>
+      <form id="form-cadastro" novalidate>
+        <label>Nome completo <input id="nome" required></label>
+        <label>CPF <input id="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required></label>
+        <label>CEP <input id="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" required></label>
+        <label>Rua <input id="rua" required></label>
+        <label>Número <input id="numero" required></label>
+        <label>Bairro <input id="bairro" required></label>
+        <label>Cidade <input id="cidade" required></label>
+        <label>Estado <input id="uf" maxlength="2" required></label>
+        <button type="submit">Finalizar cadastro</button>
+        <p id="mensagem" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Ponto do Celular.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
